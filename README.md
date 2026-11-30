@@ -48,19 +48,19 @@ const struct Sayed {
 
 <div align="center">
   <a href="https://codeforces.com/profile/askkhudry">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=askkhudry&theme=codeSTACKr&disable_animations=false&show_icons=true&force_username=true" width="420" alt="Codeforces Stats" />
+    <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=askkhudry&theme=monokai&darkMode=false" width="400" alt="Codeforces Stats" />
   </a>
 </div>
 
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img width="420" src="https://github-readme-stats.vercel.app/api?username=askkhudry&show_icons=true&theme=github_dark&hide_border=true" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api?username=askkhudry&show_icons=true&theme=github_dark&hide_border=true" />
   <img width="600" src="https://streak-stats.demolab.com?user=askkhudry&theme=github-dark&hide_border=true" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="500" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askkhudry&layout=compact&theme=github_dark&hide_border=true" />
+  <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askkhudry&layout=compact&theme=github_dark&hide_border=true" />
 </div>
