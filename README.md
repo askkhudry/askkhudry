@@ -28,12 +28,14 @@ Glad to see you here! I'm a first-year undergraduate student studying **Industri
 <div align="center">
   <img src="./a_dark_clean_terminal_console_style_poster_on_a.png" alt="Daily Routine & Philosophy" width="50%" />
 </div>
+
 ### 👤 A Little More About Me
+
 ```cpp
 const struct Sayed {
     string name = "Abu Sayed Khudry";
     string pronouns = "He / Him";
-    string institution = "KUET (Dept. of IEM)";
+    string institution = "KUET (Dept. Of IEM)";
     string program = "Phitron Batch 10";
     vector<string> completed = {"C", "C++"};
     string currentlyLearning = "Data Structures & Algorithms (DSA)";
