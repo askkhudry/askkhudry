@@ -26,7 +26,7 @@ Glad to see you here! I'm a first-year undergraduate student studying **Industri
 ### 🧠 Daily Routine & Philosophy
 
 <div align="center">
-  <img src="./a_dark_clean_terminal_console_style_poster_on_a.png" alt="Daily Routine & Philosophy" width="85%" />
+  <img src="./a_dark_clean_terminal_console_style_poster_on_a.png" alt="Daily Routine & Philosophy" width="50%" />
 </div>
 ### 👤 A Little More About Me
 ```cpp
