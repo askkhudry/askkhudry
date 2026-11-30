@@ -56,7 +56,7 @@ const struct Sayed {
 
 <div align="center">
   <img width="420" src="https://github-readme-stats.vercel.app/api?username=askkhudry&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="500" src="https://streak-stats.demolab.com?user=askkhudry&theme=github-dark&hide_border=true" />
+  <img width="600" src="https://streak-stats.demolab.com?user=askkhudry&theme=github-dark&hide_border=true" />
 </div>
 
 <br/>
