@@ -25,38 +25,9 @@ Glad to see you here! I'm a first-year undergraduate student studying **Industri
 
 ### 🧠 Daily Routine & Philosophy
 
-```bash
-# Daily Discipline & Coding Routine
-
-$ wake_up --at 5:30AM
-> morning_walk && light_breakfast
-
-$ morning_session --at 6:30AM
-> coding && Phitron_module (finish before 9:00AM)
-
-$ daytime
-> university_classes && short_nap_after_Zuhr
-
-$ afternoon
-> typing_practice && occasional_chess_or_candy_crush
-
-$ evening
-> English_practice && academic_studies
-
-$ night_session --after_Isha
-> problem_solving (Codeforces) && Git_commit
-
-$ sleep --at 11:30PM
-
-# Developer Philosophy
-
-$ advice:
-> Don't wait for motivation.
-> Build discipline.
-
-$ motto:
-> Coding is better than playing.
-```
+<div align="center">
+  <img src="./a_dark_clean_terminal_console_style_poster_on_a.png" alt="Daily Routine & Philosophy" width="85%" />
+</div>
 ### 👤 A Little More About Me
 ```cpp
 const struct Sayed {
@@ -71,4 +42,16 @@ const struct Sayed {
     vector<string> interests = {"Competitive Programming", "Mathematics", "Chess", "Traveling"};
 } sayed;
 ```
-[![GitHub Streak](https://streak-stats.demolab.com?user=askkhudry&theme=vue&hide_border=true)](https://git.io/streak-stats)
+
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=askkhudry&theme=codeSTACKr&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/askkhudry)
+
+### 📊 GitHub Statistics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=askkhudry&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="170" src="https://streak-stats.demolab.com?user=askkhudry&theme=github-dark&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=askkhudry&layout=compact&theme=github_dark&hide_border=true" />
+</div>
