@@ -60,10 +60,10 @@ const struct Sayed {
 </div>
 
 
-![Profile Views](https://komarev.com/ghpvc/?username=askkhudry&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=askkhudry&label=👀+PROFILE+VIEWS&labelColor=EC4899&color=9333EA&style=for-the-badge" />
+</div>
 
-
-<br/>
 
 <div align="center">
   <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=askkhudry&layout=compact&theme=github_dark&hide_border=true" />
