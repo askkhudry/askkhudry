@@ -59,6 +59,10 @@ const struct Sayed {
   <img width="600" src="https://streak-stats.demolab.com?user=askkhudry&theme=github-dark&hide_border=true" />
 </div>
 
+
+![Profile Views](https://komarev.com/ghpvc/?username=askkhudry&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
+
+
 <br/>
 
 <div align="center">
